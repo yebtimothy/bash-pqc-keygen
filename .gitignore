@@ -1,0 +1,24 @@
+# Binary
+pqc-tool
+
+# Ephemeral keys/certs from make test
+*.key
+*.pub
+*.crt
+*.sig
+ca/
+server/
+
+# Test / coverage
+*.test
+coverage.out
+coverage.html
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+vendor/
